@@ -66,6 +66,12 @@ namespace Content.Shared.Examine
             if (MobStateSystem.IsIncapacitated(examiner))
                 return false;
 
+            // Mono: Lets systems (e.g. Overwatch camera viewing) override details range checks for specific targets.
+            var detailsOverrideEv = new ExamineRangeOverrideEvent(examiner, entity);
+            RaiseLocalEvent(examiner, ref detailsOverrideEv);
+            if (detailsOverrideEv.Handled)
+                return detailsOverrideEv.InRange;
+
             if (!InRangeUnOccluded(examiner, entity, ExamineDetailsRange))
                 return false;
 
@@ -113,6 +119,15 @@ namespace Content.Shared.Examine
 
             if (!examinerComp.CheckInRangeUnOccluded)
                 return true;
+
+            // Mono: Lets systems (e.g. Overwatch camera viewing) override examine range and map checks for specific targets.
+            if (examined != null)
+            {
+                var overrideEv = new ExamineRangeOverrideEvent(examiner, examined.Value);
+                RaiseLocalEvent(examiner, ref overrideEv);
+                if (overrideEv.Handled)
+                    return overrideEv.InRange;
+            }
 
             if (EntityManager.GetComponent<TransformComponent>(examiner).MapID != target.MapId)
                 return false;
@@ -289,6 +304,22 @@ namespace Content.Shared.Examine
 
             return newMessage;
         }
+    }
+
+    /// <summary>
+    ///     Mono: Raised directed on the examiner when checking if they can examine a target.
+    ///     Unlike <see cref="SharedInteractionSystem.InRangeOverrideEvent"/>, this only affects
+    ///     examination checks (including details range), never interactions.
+    ///     Lets systems such as camera viewing allow examining through a remote viewpoint.
+    /// </summary>
+    [ByRefEvent]
+    public record struct ExamineRangeOverrideEvent(EntityUid Examiner, EntityUid Examined)
+    {
+        public readonly EntityUid Examiner = Examiner;
+        public readonly EntityUid Examined = Examined;
+
+        public bool Handled;
+        public bool InRange = false;
     }
 
     /// <summary>
