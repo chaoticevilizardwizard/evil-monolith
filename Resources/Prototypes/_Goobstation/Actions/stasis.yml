@@ -9,8 +9,8 @@
       sprite: _Goobstation/Actions/chronoblink.rsi
       state: effect
     event: !type:TeleportSpellEvent
-    range: 15
-    useDelay: 15
+    range: 200
+    useDelay: 1
     itemIconStyle: NoItem
     checkCanAccess: false
     sound:

@@ -2,6 +2,7 @@
   name: futuristic pen
   parent: PenCentcom
   id: PenFuture
+  suffix: futuristic, DEBUG, DO NOT MAP
   description: Some theories claim that the apocalypse of 3024 happened because of the pens
   components:
   - type: Sprite

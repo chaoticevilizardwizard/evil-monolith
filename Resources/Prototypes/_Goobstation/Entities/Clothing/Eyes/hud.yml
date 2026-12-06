@@ -2,6 +2,7 @@
   parent: ClothingEyesHudOmni
   id: ClothingEyesHudChrono
   name: futuristic visor
+  suffix: futuristic, DEBUG, DO NOT MAP
   description: A visior from the future, capable of displaying almost anything.
   components:
   - type: Sprite
@@ -11,11 +12,11 @@
   - type: Tag
     tags:
     - PetWearable
-    
+
 - type: entity
   parent: ClothingEyesHudChrono
   id: ClothingEyesHudChronoUnremoveable
-  suffix: Unremoveable
+  suffix: Unremoveable, futuristic, DEBUG, DO NOT MAP
   components:
   - type: Unremoveable
   - type: Tag

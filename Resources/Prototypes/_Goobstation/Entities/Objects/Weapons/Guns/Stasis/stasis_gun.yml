@@ -11,38 +11,59 @@
     size: Large
   - type: GunWieldBonus
     minAngle: -43
-    maxAngle: -43
+    maxAngle: -44
   - type: Wieldable
+    unwieldOnUse: false
   - type: Gun
-    cameraRecoilScalar: 0.1
-    fireRate: 0.5
-    selectedMode: SemiAuto
-    angleDecay: 45
     minAngle: 44
     maxAngle: 45
+    selectedMode: Burst
+    fireRate: 4
+    burstCooldown: 0.45
+    burstFireRate: 12
+    shotsPerBurst: 3
     availableModes:
     - SemiAuto
+    - FullAuto
+    - Burst
     soundGunshot:
-      path: /Audio/_Goobstation/Weapons/ChronoLegionnaire/stasisgun_shoot.ogg
+      path: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
   - type: Appearance
   - type: Clothing
     sprite: _Goobstation/Objects/Weapons/Guns/ChronoLegionnaire/stasisgun.rsi
     quickEquip: false
     slots:
     - Belt
-  - type: UseDelay
-    delay: 0.25
-  - type: ClothingSlotAmmoProvider
-    targetSlot: BACK
-    providerWhitelist:
-      tags:
-      - StasisBattery
+  - type: Battery
+    maxCharge: 3800
+    startingCharge: 3800
+  - type: EnergyGun
+    fireModes:
+    - proto: BulletChronoKill
+      fireCost: 150
+      name: kill
+    - proto: BulletChronoDeclone
+      fireCost: 250
+      name: decloner
+    - proto: BulletStasis
+      fireCost: 1000
+      name: stasis
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletChronoKill
+    fireCost: 150
+  - type: BatterySelfRecharger
+    autoRecharge: true
+    autoRechargeRate: 150
+    autoRechargePause: true
+    autoRechargePauseTime: 2
+  - type: EmpResistance
+    coefficient: 0
 
 - type: entity
   id: WeaponStasisGun
   parent: WeaponStasisGunBase
-  name: stasis gun
-  description: A device to stop the temporal flow of any living (or not) creature
+  name: TVA QBH-93 temporal carbine
+  description: An advanced energy weapon invented by the Future TSFMC, it notably fires projectiles instead of hitscans in turn for significantly increased damage output. It has multiple selectable modes including the ability to freeze people in time.
   components:
   - type: Sprite
     sprite: _Goobstation/Objects/Weapons/Guns/ChronoLegionnaire/stasisgun.rsi

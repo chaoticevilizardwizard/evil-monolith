@@ -2,6 +2,7 @@
   id: JetpackChrono
   parent: BaseJetpack
   name: futuristic jetpack
+  suffix: futuristic, DEBUG, DO NOT MAP
   description: Magnetically attached jetpack that holds extreme amount of gas. It is used as an oxygen cylinder.
   components:
   - type: Item
@@ -30,6 +31,6 @@
 - type: entity
   id: JetpackChronoUnremoveable
   parent: JetpackChrono
-  suffix: Unremoveable
+  suffix: Unremoveable, futuristic, DEBUG, DO NOT MAP
   components:
   - type: Unremoveable

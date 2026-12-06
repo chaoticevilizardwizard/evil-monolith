@@ -2,7 +2,8 @@
   parent: ClothingBackpack
   id: ClothingBackpackStasisBattery
   name: stasis storage
-  description: Stores energy to freeze time flow, warping the space inside for more capacity.
+  suffix: futuristic, DEBUG, DO NOT MAP
+  description: A highly advanced backpack developed by the Future TSFMC that also functions as a portable universal-recharger.
   components:
   - type: Sprite
     sprite: _Goobstation/Clothing/Back/Backpacks/stasis_back.rsi
@@ -10,43 +11,52 @@
   - type: Clothing
     slots: BACK
     sprite: _Goobstation/Clothing/Back/Backpacks/stasis_back.rsi
-  - type: BasicEntityAmmoProvider
-    proto: BulletStasis
-    capacity: 1
-    count: 1
-  - type: RechargeBasicEntityAmmo
-    rechargeCooldown: 2.5
-    rechargeSound:
-      path: /Audio/_Goobstation/Weapons/ChronoLegionnaire/stasisgun_reload.ogg
   - type: Item
     size: Ginormous
   - type: Storage
-    maxItemSize: Huge
+    maxItemSize: Ginormous
     grid:
-    - 0,0,8,5
+    - 0,0,20,10
   - type: Tag
     tags:
     - StasisBattery
-    - WhitelistChameleon
+  - type: ExplosionResistance
+    damageCoefficient: 0
+  - type: Charger
+    chargeRate: 250
+    slotId: charger_slot
+    portable: true
+  - type: PowerChargerVisuals
+  - type: ApcPowerReceiver
+    needsPower: false
+    powerLoad: 0
+  - type: ItemSlots
+    slots:
+      charger_slot:
+        ejectOnInteract: false # Mono
+        ejectOnUse: true # Mono
+        whitelist:
+          components:
+          - Battery #Accepts everything that can be charged
 
 - type: entity
   parent: ClothingBackpackStasisBattery
   id: ClothingBackpackStasisBatteryUnremoveable
-  suffix: Unremoveable
+  suffix: Unremoveable, futuristic, DEBUG, DO NOT MAP
   components:
   - type: Unremoveable
 
 - type: entity
   parent: ClothingBackpackStasisBatteryUnremoveable
   id: ClothingBackpackStasisBatteryUnremoveableFilled
-  suffix: Filled, Unremoveable
+  suffix: Filled, Unremoveable, futuristic, DEBUG, DO NOT MAP
   components:
   - type: StorageFill
     contents:
       - id: StasisCage
         amount: 4
       - id: MedkitCombatStasiziumFilled
-      - id: StasisBaton
+#      - id: StasisBaton #Mono
       - id: FreedomImplanter
       - id: ScramImplanter
       - id: MindShieldImplanter
@@ -55,6 +65,11 @@
       - id: HandHeldMassScanner
       - id: Flash
       - id: TimelineDisruptorFlatpack
+      - id: PinpointerStation
+      - id: WhiteholeGrenade
+        amount: 4
+      - id: SingularityGrenade
+        amount: 4
 
 - type: entity
   parent: [Clothing, ClothingSlotBase]

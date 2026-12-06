@@ -2,6 +2,7 @@
   parent: AdminPDA
   id: ChronoPDA
   name: futuristic PDA
+  suffix: futuristic, DEBUG, DO NOT MAP
   description: A powerful quantum computer disguised as a regular pda for disguise.
   components:
   - type: Sprite
@@ -24,6 +25,14 @@
   - type: Icon
     sprite: _Goobstation/Objects/Devices/pda.rsi
     state: pda-chrono
+
+- type: entity
+  parent: AdminPDA
+  id: ChronoPDAUnremoveable
+  name: futuristic PDA
+  suffix: Unremoveable, futuristic, DEBUG, DO NOT MAP
+  components:
+  - type: Unremoveable
 
 - type: entity
   parent: CentcomPDA

@@ -2,6 +2,7 @@
   parent: ClothingShoesBootsMag
   id: ClothingShoesBootsChrono
   name: futuristic boots
+  suffix: futuristic, DEBUG, DO NOT MAP
   description: An advanced futuristic shoe that guarantees wearer comfort and full traction on any surface
   components:
   - type: Sprite
@@ -11,8 +12,8 @@
     sprite: _Goobstation/Clothing/Shoes/Boots/chronolegioneer.rsi
   - type: Magboots
   - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
+    walkModifier: 1.5
+    sprintModifier: 1.5
   - type: NoSlip
   - type: Tag
     tags:
@@ -20,12 +21,14 @@
   - type: FootstepModifier
     footstepSoundCollection:
       collection: FootstepHeavySuit
+      params:
+        volume: -20
   - type: ClothingSlowOnDamageModifier # Mono
-    modifier: 0.25 # Mono
+    modifier: 0.1 # Mono
 
 - type: entity
   parent: ClothingShoesBootsChrono
   id: ClothingShoesBootsChronoUnremoveable
-  suffix: Unremoveable
+  suffix: Unremoveable, futuristic, DEBUG, DO NOT MAP
   components:
   - type: Unremoveable

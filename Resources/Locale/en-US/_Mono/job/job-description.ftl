@@ -34,3 +34,6 @@ job-description-godfather = Maintain your hold on the Underground through coerci
 
 # MARK: CROCUS
 job-description-crocus-dockworker = Try to survive being in the crossfire between 2 sides. You've only got your basic work gear.
+
+# Misc
+job-description-chronotech = Enforce the will of the future TSFMC, erase specific provided targets from the timeline, and dont alert the greater population of your existence to ensure the future.

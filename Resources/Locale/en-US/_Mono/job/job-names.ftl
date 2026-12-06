@@ -39,3 +39,6 @@ job-name-godfather = Godfather
 
 # MARK: CROCUS
 job-name-crocus-dockworker = Jianghui Dockworker
+
+# Misc
+job-name-chronotech = Chronotech Legionnaire

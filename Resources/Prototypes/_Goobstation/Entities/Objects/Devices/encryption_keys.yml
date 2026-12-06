@@ -2,11 +2,24 @@
   parent: EncryptionKey
   id: EncryptionKeyFuture
   name: futuristic encryption key
-  description: whiskey echo... what's next?
+  suffix: futuristic, DEBUG, DO NOT MAP
+  description: A futuristic key with TSFMC stylization, it doesnt look like its meant to be here...
   components:
   - type: EncryptionKey
     channels:
     - Common
+    - Future
+    - RadioShow
+    - Ussp
+    - Letoferol
+    - CorticalBorer
+    - Remnants
+    - Viper
+    - Freeport
+    - Mieyo
+    - Traffic
+    - Nfsd
+    - CentCom
     - Command
     - Engineering
     - Medical
@@ -14,14 +27,13 @@
     - Security
     - Service
     - Supply
-    - Freelance
-    # - Binary # replaced with collective mind
-    - Handheld
-    - CentCom
-    - Future
     - Syndicate
+    - Handheld
+    - Freelance
+    - VanguardCommand
+    - Xenoborg
+    - Mothership
   - type: Sprite
     sprite: Objects/Devices/encryption_keys.rsi
     layers:
     - state: crypt_silver
-    - state: nano_label

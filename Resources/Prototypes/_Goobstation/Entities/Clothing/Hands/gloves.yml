@@ -1,8 +1,9 @@
 - type: entity
   parent: ClothingHandsBase
   id: ClothingHandsGlovesChronoLegioneer
-  name: futuristic gloves
-  description: Futuristic gloves made of an unknown material that doesn't leave any trace
+  name: futuristic combat gloves
+  suffix: futuristic, DEBUG, DO NOT MAP
+  description: Futuristic combat gloves made of an unknown material that doesn't leave any trace
   components:
   - type: Sprite
     sprite: _Goobstation/Clothing/Hands/Gloves/chronolegioneer.rsi

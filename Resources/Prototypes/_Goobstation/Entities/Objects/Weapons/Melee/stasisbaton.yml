@@ -2,7 +2,8 @@
   name: futuristic stunbaton
   parent: Stunbaton
   id: StasisBaton
-  description: An advanced security baton for shutting down interfering tiders
+  suffix: futuristic, DEBUG, DO NOT MAP
+  description: An advanced security baton for shutting down interfering civilians, when disabled its a brutal blunt weapon.
   components:
   - type: Sprite
     sprite: _Goobstation/Objects/Weapons/Melee/stasisbaton.rsi
@@ -27,6 +28,7 @@
         variation: 0.250
   - type: StaminaDamageOnHit
     damage: 75
+    overtime: 100
     sound: /Audio/Weapons/egloves.ogg
   - type: UseDelay
   - type: Item
@@ -34,3 +36,20 @@
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 5
+  - type: EmpResistance
+    coefficient: 0
+  - type: MeleeWeapon
+    angle: 0
+    wideAnimationRotation: 135
+    damage:
+      types:
+        Blunt: 28
+        Structural: 80
+#    animation: WeaponArcSlash
+  - type: StaminaDamageOnCollide
+    damage: 75
+    overtime: 100
+  - type: ItemToggleMeleeWeapon
+    activatedDamage:
+      types:
+        Blunt: 0

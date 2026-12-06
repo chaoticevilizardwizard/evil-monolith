@@ -10,7 +10,45 @@
     outerClothing: ClothingOuterHardsuitChronolegioneerUnremoveable
     suitstorage: JetpackChronoUnremoveable
     shoes: ClothingShoesBootsChronoUnremoveable
-    id: ChronoPDA
+    id: ChronoPDAUnremoveable
     belt: WeaponStasisGun
-    pocket1: PinpointerStation
+    pocket1: StasisBaton
     pocket2: SonicScrewdriver
+
+- type: job
+  id: ChronoLegionnaire
+  name: job-name-chronotech
+  description: job-description-chronotech
+  playTimeTracker: JobChronoLegionnaire
+  requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 360000 # 100 hours
+  enforcedPlayTime: true
+  whitelisted: true
+  startingGear: ChronoLegionnaireGear
+  icon: JobIconFuture
+  requireAdminNotify: true
+  supervisors: job-supervisors-centcom
+  setPreference: false
+  assignedCompany: TSF
+  canBeAntag: false
+  guides:
+  - TSFMC_Entry
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - TSFMC
+    - type: RadioOnCryosleep
+      radioChannel: Future
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: CommandStaff
+  - !type:AddLanguageSpecial
+    languagesSpoken:
+    - Universal
+    languagesUnderstood:
+    - Universal

@@ -2,6 +2,7 @@
   parent: ClothingHeadset
   id: ClothingHeadsetChronolegioneer
   name: futuristic over-ear headset
+  suffix: futuristic, DEBUG, DO NOT MAP
   description: A headset from the future that can pick up most station frequencies.
   components:
   - type: ContainerFill
@@ -16,6 +17,6 @@
 - type: entity
   parent: ClothingHeadsetChronolegioneer
   id: ClothingHeadsetChronolegioneerUnremoveable
-  suffix: Unremoveable
+  suffix: Unremoveable, futuristic, DEBUG, DO NOT MAP
   components:
   - type: Unremoveable

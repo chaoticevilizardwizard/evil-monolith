@@ -3,15 +3,33 @@
   name: chrono legionnaire
   components:
     - type: Sprite
-      sprite: Mobs/Species/Human/parts.rsi
-      state: full
+      sprite: _Goobstation/Clothing/Head/Hardsuits/chronolegioneer.rsi
+      state: icon
     - type: RandomMetadata
-      nameSegments: [ names_borer ]
+      nameSegments:
+        - NamesFirstMilitaryLeader
+        - NamesLastMilitary
     - type: RandomHumanoidSpawner
       settings: ChronoLegionnaire
 
 - type: randomHumanoidSettings
   id: ChronoLegionnaire
+  randomizeName: false
+  speciesBlacklist: #No species that will be a pain to play / Dont work with the loadout.
+  - Monkey
+  - Kobold
+  - Oni
+  - Vox
+  - IPC
   components:
     - type: Loadout
       prototypes: [ ChronoLegionnaireGear ]
+    - type: GhostRole
+      name: ghost-role-information-chronotech-name
+      description: ghost-role-information-chronotech-description
+      rules: ghost-role-information-chronotech-rules
+      raffle:
+        settings: short
+      mindRoles:
+      - MindRoleGhostRoleFamiliar
+    - type: GhostTakeoverAvailable

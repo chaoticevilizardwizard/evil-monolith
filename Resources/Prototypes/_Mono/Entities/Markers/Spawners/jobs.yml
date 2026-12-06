@@ -298,3 +298,15 @@
     sprite: _NF/Markers/jobs.rsi
     layers:
     - state: green
+
+- type: entity
+  id: SpawnPointChronotech
+  parent: SpawnPointJobBase
+  name: Chronotech
+  components:
+  - type: SpawnPoint
+    job_id: ChronoLegionnaire
+  - type: Sprite
+    sprite: _NF/Markers/jobs.rsi
+    layers:
+    - state: green

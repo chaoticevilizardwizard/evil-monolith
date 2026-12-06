@@ -1,23 +1,24 @@
 #chrono/future soldier hardsuit
 
 - type: entity
-  parent: ClothingOuterHardsuitBase
+  parent: [MonoEnergyShieldClothing, ClothingOuterHardsuitBaseNoPlateholder]
   id: ClothingOuterHardsuitChronolegioneer
-  name: futuristic hardsuit
-  description: A hardsuit covered in an unknown material that protects against most material and temporal damage
+  name: TSFMC M3000 "Timekeeper" tacsuit
+  suffix: futuristic, DEBUG, DO NOT MAP
+  description: A highly advanced tacsuit from an unknown time, it has small encriptions in Sol on the armor dating its creation several hundred years into the future.
   components:
   - type: Sprite
     sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/chronolegioneer.rsi
   - type: Clothing
     sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/chronolegioneer.rsi
   - type: PressureProtection
-    highPressureMultiplier: 0.02
-    lowPressureMultiplier: 1000
+    highPressureMultiplier: 0
+    lowPressureMultiplier: 100000
   - type: TemperatureProtection
-    heatingCoefficient: 0.001
-    coolingCoefficient: 0.001
+    heatingCoefficient: 0
+    coolingCoefficient: 0
   - type: ExplosionResistance
-    damageCoefficient: 0.05
+    damageCoefficient: 0.01
   - type: Armor
     modifiers:
       coefficients:
@@ -26,8 +27,9 @@
         Piercing: 0.05
         Heat: 0.05
         Cold: 0.05
-        Radiation: 0.05
-        Caustic: 0.05
+        Radiation: 0
+        Caustic: 0
+        Cellular: 0
   - type: ClothingSpeedModifier
     walkModifier: 0.70
     sprintModifier: 0.70
@@ -42,11 +44,46 @@
       head:  ClothingHeadHelmetHardsuitChronolegioneer
       helmetcover: ClothingHeadHelmetCoverBlock
       helmetattachment: ClothingHeadHelmetAttachmentBlock
+  - type: StaminaDamageResistance
+    coefficient: 0
+  - type: PersonalShield
+    visuals:
+      fillLevel: 0.15
+      hexDensity: 3
+      pixelGrid: 96
+      color: "#FFFFFF"
+      scale: 2.0
+    shield:
+      maxCharge: 750
+      regenRate: 30
+      spinupTime: 0.2
+      breakCooldown: 5
+      powerDraw: 0.25
+      blockModifier:
+        coefficients:
+          Heat: 2
+          Blunt: 2
+          Slash: 2
+          Piercing: 2
+  - type: Battery
+    maxCharge: 600
+    startingCharge: 600
+  - type: BatterySelfRecharger
+    autoRecharge: true
+    autoRechargeRate: 5
+    autoRechargePauseTime: 5
+  - type: EmpResistance
+    coefficient: 0
+  - type: ExtendDescription
+    descriptionList:
+    - description: Alt-click or otherwise interact to toggle the hardlight shield.
+      color: "#4f94ad"
+      requireDetailRange: true
 
 - type: entity
   parent: ClothingOuterHardsuitChronolegioneer
   id: ClothingOuterHardsuitChronolegioneerUnremoveable
-  suffix: Unremoveable
+  suffix: Unremoveable, futuristic, DEBUG, DO NOT MAP
   components:
   - type: Unremoveable
 

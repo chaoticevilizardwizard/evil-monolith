@@ -3,6 +3,7 @@
   name: tachyon portal
   description: Looks futuristic.
   parent: [ BasePortal, BaseShadow ]
+  suffix: futuristic, DEBUG, DO NOT MAP
   components:
   - type: Portal
     arrivalSound: /Audio/Items/hiss.ogg
