@@ -58,6 +58,12 @@
     autoRechargePauseTime: 2
   - type: EmpResistance
     coefficient: 0
+  - type: RestrictById
+    restrictMelee: true
+    restrictRanged: true
+    isEmaggable: false
+  - type: AccessReader
+    access: [['Future']]
 
 - type: entity
   id: WeaponStasisGun

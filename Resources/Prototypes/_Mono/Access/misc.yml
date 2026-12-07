@@ -23,3 +23,8 @@
   - USSPCommand
   - Underground
   - Godfather
+  - Future
+
+- type: accessLevel
+  id: Future
+  name: id-card-access-level-future
