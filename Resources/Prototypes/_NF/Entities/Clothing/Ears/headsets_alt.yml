@@ -26,7 +26,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian #Mono
       - EncryptionKeyNfsd
       - EncryptionKeyCommand
   - type: Sprite
@@ -61,7 +60,6 @@
   - type: ContainerFill
     containers:
       key_slots: # Mono: no master keys
-      - EncryptionKeyStationFactionAllCivilian #Mono
       - EncryptionKeyNfsd
       - EncryptionKeyCommand
   - type: Sprite

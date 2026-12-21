@@ -58,3 +58,4 @@
     - BaseSecurityUplinkRadio
     - RadioHandheldNF # Mono
     - BookTSFSOP
+    - EncryptionKeyStationFactionAllCivilian #Mono

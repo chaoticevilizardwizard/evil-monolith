@@ -235,7 +235,6 @@
     containers:
       key_slots:
       - EncryptionKeySecurity
-      - EncryptionKeyStationFactionAllCivilian #Mono
   - type: Sprite
     sprite: Clothing/Ears/Headsets/security.rsi
   - type: Clothing
@@ -252,7 +251,6 @@
       key_slots:
       - EncryptionKeyMedical
       - EncryptionKeySecurity
-      - EncryptionKeyStationFactionAllCivilian #Mono
   - type: Sprite
     sprite: Clothing/Ears/Headsets/brigmedic.rsi
   - type: Clothing

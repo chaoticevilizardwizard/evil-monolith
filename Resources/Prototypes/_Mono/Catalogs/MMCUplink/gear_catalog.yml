@@ -108,6 +108,18 @@
       tags:
       - MMCUplink
 
+- type: listing
+  id: MMCEncryptionKeyStationFactionAllCivilian
+  productEntity: EncryptionKeyStationFactionAllCivilian
+  cost:
+    MMCIndustrialCredit: 1
+  categories:
+  - UplinkMmcGear
+  conditions:
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - MMCUplink
 # Tools
 
 - type: listing

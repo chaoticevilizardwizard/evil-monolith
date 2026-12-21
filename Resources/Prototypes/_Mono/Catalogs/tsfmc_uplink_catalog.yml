@@ -14,6 +14,19 @@
           - SecurityUplink
 
 - type: listing
+  id: TSFMCEncryptionKeyStationFactionAllCivilian
+  productEntity: EncryptionKeyStationFactionAllCivilian
+  cost:
+    FederationMilitaryCredit: 1
+  categories:
+    - UplinkSecurityUtility
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink
+
+- type: listing
   id: UplinkSecurityAnnie
   name:  uplink-security-annie-name
   description: uplink-security-annie-desc

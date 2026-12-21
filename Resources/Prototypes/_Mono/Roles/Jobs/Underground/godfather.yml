@@ -29,7 +29,7 @@
   displayWeight: 150
   accessGroups:
   - GeneralAccess
-  access: 
+  access:
   - Underground
   - Godfather
   guides:
@@ -74,3 +74,4 @@
     - Magazine9x19mmPistolHighCapacityFMJ
     - Magazine9x19mmPistolHighCapacityFMJ
     - ContractorIDCard
+    - EncryptionKeyStationFactionAllCivilian

@@ -253,6 +253,19 @@
       - PirateUplink
 
 - type: listing
+  id: PDVEncryptionKeyStationFactionAllCivilian
+  productEntity: EncryptionKeyStationFactionAllCivilian
+  cost:
+    Doubloon: 1
+  categories:
+  - UplinkPirateUtility
+  conditions:
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - PirateUplink
+
+- type: listing
   id: UplinkPirateImplanterEmpty
   name: uplink-pirate-empty-implanter-name
   description: uplink-pirate-empty-implanter-desc

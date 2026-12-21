@@ -11,7 +11,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyNfsd
 
 - type: entity
@@ -22,7 +21,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyNfsd
       - EncryptionKeyCommand
   - type: Sprite
@@ -38,7 +36,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyNfsd
       - EncryptionKeyCommand
   - type: Sprite
@@ -58,7 +55,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyNfsd
       - EncryptionKeyCommand
 
@@ -71,7 +67,6 @@
     containers:
       key_slots:
       - EncryptionKeyCommand
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyNfsd
       - EncryptionKeySecurity
       - EncryptionKeyCentCom
@@ -109,7 +104,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyUssp
       - EncryptionKeyFreeport
 
@@ -126,7 +120,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyUssp
       - EncryptionKeyFreeport
 
@@ -144,7 +137,6 @@
         key_slots:
           - EncryptionKeyFreelance
           - EncryptionKeyVanguardCommand
-          - EncryptionKeyStationFactionAllCivilian
     - type: Sprite
       sprite: Clothing/Ears/Headsets/freelance.rsi
     - type: Clothing
@@ -177,7 +169,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyViper
       - EncryptionKeyFreeport
 
@@ -205,7 +196,6 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyMieyo
 
 - type: entity
@@ -221,17 +211,5 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyStationFactionAllCivilian
       - EncryptionKeyMieyo
       - EncryptionKeyMieyoCommand
-
-#MD
-- type: entity
-  parent: ClothingHeadsetMedical
-  id: ClothingHeadsetMD
-  name: MD headset
-  components:
-  - type: ContainerFill
-    containers:
-      key_slots:
-      - EncryptionKeyStationFactionAllCivilian

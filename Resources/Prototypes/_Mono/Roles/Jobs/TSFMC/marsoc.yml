@@ -65,3 +65,6 @@
     misc2: ClothingNeckWearableCameraTSF
   inhand:
   - UndeterminedTSFMarsocKit
+  storage:
+    back:
+    - EncryptionKeyStationFactionAllCivilian

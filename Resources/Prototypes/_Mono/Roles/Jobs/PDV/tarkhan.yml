@@ -65,3 +65,6 @@
     misc2: ClothingNeckWearableCameraPDV
   inhand:
   - UndeterminedPDVTarkhanKit
+  storage:
+    back:
+    - EncryptionKeyStationFactionAllCivilian

@@ -39,4 +39,5 @@
   storage:
     back:
     - RadioHandheldNF
+    - EncryptionKeyStationFactionAllCivilian
 

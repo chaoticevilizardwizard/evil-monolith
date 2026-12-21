@@ -52,3 +52,4 @@
     - BaseSecurityUplinkRadioDeputy #Mono: Added Deputy uplink
     - RadioHandheldNF # Mono
     - BookTSFSOP
+    - EncryptionKeyStationFactionAllCivilian #Mono

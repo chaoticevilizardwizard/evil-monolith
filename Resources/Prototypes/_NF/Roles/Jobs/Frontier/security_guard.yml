@@ -41,4 +41,5 @@
     back:
     - EncryptionKeyService
     - EncryptionKeySecurity
+    - EncryptionKeyStationFactionAllCivilian #Mono
   # - ShipVoucherFrontierGuard # Mono
