@@ -389,6 +389,13 @@
   sprites:
   - sprite: _Mono/Mobs/Customization/hydrakin_parts.rsi
     state: cyber_left_leg_upper
+
+- type: marking
+  id: HydrakinCyberLeftLegLower
+  bodyPart: LLeg
+  markingCategory: Legs
+  speciesRestriction: [Hydrakin]
+  sprites:
   - sprite: _Mono/Mobs/Customization/hydrakin_parts.rsi
     state: cyber_left_leg_lower
 
@@ -400,6 +407,13 @@
   sprites:
   - sprite: _Mono/Mobs/Customization/hydrakin_parts.rsi
     state: cyber_upper_leg
+
+- type: marking
+  id: HydrakinCyberRightLegLower
+  bodyPart: RLeg
+  markingCategory: Legs
+  speciesRestriction: [Hydrakin]
+  sprites:
   - sprite: _Mono/Mobs/Customization/hydrakin_parts.rsi
     state: cyber_lower_leg
 
