@@ -1,9 +1,10 @@
 - type: alertLevels
   id: stationAlerts
-  defaultLevel: green
+  defaultLevel: blue #Mono
   levels:
     green:
       announcement: alert-level-green-announcement
+      sound: /Audio/Misc/notice2.ogg #Mono
       color: Green
       emergencyLightColor: LawnGreen
       shuttleTime: 600
@@ -16,13 +17,14 @@
       shuttleTime: 600
     violet:
       announcement: alert-level-violet-announcement
-      sound: /Audio/Misc/notice1.ogg
+      sound: /Audio/_Goobstation/Announcements/violet.ogg #Mono - Goobstations soundtrack for violet
       color: Violet
       emergencyLightColor: Violet
       forceEnableEmergencyLights: true
       shuttleTime: 600
     yellow:
       announcement: alert-level-yellow-announcement
+      selectable: false #Mono
       sound: /Audio/Misc/notice1.ogg
       color: Yellow
       emergencyLightColor: Goldenrod
@@ -30,7 +32,7 @@
       shuttleTime: 600
     red:
       announcement: alert-level-red-announcement
-      sound: /Audio/Misc/redalert.ogg
+      sound: /Audio/Misc/delta_alt.ogg #Mono
       color: Red
       emergencyLightColor: Red
       forceEnableEmergencyLights: true
@@ -62,7 +64,7 @@
       announcement: alert-level-epsilon-announcement
       selectable: false
       sound:
-        path: /Audio/Misc/epsilon.ogg
+        path: /Audio/_Goobstation/Announcements/amberalarm.ogg #Mono - Old alert said 'Station is now under central command' and thats incorrect here, also this sounds way more like the Its So Over sound
         params:
           volume: -2
       disableSelection: true

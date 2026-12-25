@@ -12,60 +12,36 @@ alert-level-unknown-instructions = Unknown.
 
 # Monolith: added Monolith-specific alert text
 
-# alert-level-green = Green
-alert-level-green = 5 - GREEN
-# alert-level-green-announcement = It is now safe to return to your workplaces.
-# alert-level-green-instructions = Do your job.
-alert-level-green-announcement = The sector is now considered safe, return to operations as normal.
-alert-level-green-instructions = Sector is safe.
+alert-level-green = 7 - GREEN
+alert-level-green-announcement = The Trans-Solarian Federation has determined that the Colossus Sector is free of any threats to order, peace, sector stability and civilian safety.
+alert-level-green-instructions = Sector is secured, resume operations as normal.
 
-# alert-level-blue = Blue
-alert-level-blue = 4 - BLUE
-# alert-level-blue-announcement = There is a confirmed threat to TSF rogue space. Security should perform random checks. Crewmembers are advised to be vigilant and report suspicious activity.
-# alert-level-blue-instructions = Crewmembers are advised to be vigilant and report suspicious activity.
-alert-level-blue-announcement = There is a threat in Colossus sectorspace. Crews are advised to be vigilant and report hostile activity.
-alert-level-blue-instructions = Crews are encouraged to be vigilant and report hostile activity.
+alert-level-blue = 6 - BLUE
+alert-level-blue-announcement = The Trans-Solarian Federation has determined that the Colossus Sector houses considerable threat to civilian safety and sector stability. Civilians are advised to report any known fugitives, members of hostile organisations or any other suspicious activity to the TSFMC stationed at Flagship Halcyon.
+alert-level-blue-instructions = Report any suspicious activity to the TSFMC.
 
-# alert-level-red = Red
-alert-level-red = 3-i - RED
-# alert-level-red-announcement = There is an immediate threat to the station. Security should prepare to use lethal force if necessary. Crewmembers should find a safe place to shelter in, and are advised to follow any present authorities.
-# alert-level-red-instructions = Crewmembers should find a safe place to shelter in, and are advised to follow any present authorities.
-alert-level-red-announcement = There is an immediate and significant threat to the sector. Crews should cooperate to ensure mutual safety.
-alert-level-red-instructions = Crews should cooperate to ensure mutual safety and must report hostile activity.
+alert-level-yellow = 5 - YELLOW
+alert-level-yellow-announcement = The Trans-Solarian Federation has detected catastrophic damage to sector infrastructure, all active personnel and civilians are to assist in repairing the sectors points-of-interest as preparation for colonization.
+alert-level-yellow-instructions = Repair all important sector structures so the TSFMC may send in their colonization vessels.
 
-# alert-level-violet = Violet
-alert-level-violet = 3-ii - VIOLET
-# alert-level-violet-announcement = There is a viral threat on the station. Medical staff are advised to isolate crewmembers with any symptoms. Crewmembers are advised to distance themselves from others and perform safety measures to prevent further spread.
-# alert-level-violet-instructions = Crewmembers are advised to distance themselves from others and perform safety measures to prevent further spread.
-alert-level-violet-announcement = There is a significant biological/anomalous threat in the sector. Medical staff are advised to isolate individuals showing symptoms. Crews are advised to limit interaction with others and enforce safety measures to prevent further spread.
-alert-level-violet-instructions = Crews are advised to limit interaction with others and enforce safety measures to prevent further spread.
+alert-level-violet = ! 4 ! - VIOLET
+alert-level-violet-announcement = The Trans-Solarian Federation has detected the presence of a biological weapon within the Colossus Sector. Civilians are advised to be on high alert, take any measures necessary to ensure their own safety and listen to orders given by the TSFMC.
+alert-level-violet-instructions = !! WARNING: CLASS 7 BIOHAZARD DETECTED IN THE SECTOR !!
 
-# alert-level-yellow = Yellow
-alert-level-yellow = 3-iii - YELLOW
-# alert-level-yellow-announcement = There is a structural or atmospheric threat within the station. Engineering staff are advised to immediately respond and perform safety measures. Crewmembers are advised to stay away from the threat, and stay in their workplaces if necessary.
-# alert-level-yellow-instructions = Crewmembers are advised to stay away from the threat, and stay in their workplaces if necessary.
-alert-level-yellow-announcement = Sector infrastructure has been structurally or atmospherically compromised. Engineering staff are advised to immediately respond and assist where possible. Crews are advised to stay away from the threat and cooperate with sector command.
-alert-level-yellow-instructions = Crews are advised to stay away from the threat and cooperate with sector command.
+alert-level-red = ! 3 ! - RED
+alert-level-red-announcement = The Trans-Solarian Federation has determined that the Colossus Sector is in or approaching a state of war, endangering the well-being of many of its inhabitants. Civilians are implored to enlist at TSFMC Flagship Halcyon and fight to defend their sector from terrorists and other hostile elements.
+alert-level-red-instructions = Aid the Federation in defending the sector from hostile elements.
 
-# alert-level-gamma = Gamma
-alert-level-gamma = 2 - GAMMA
-# alert-level-gamma-announcement = Central Command has ordered the Gamma security level on the station. Security is to have weapons equipped at all times, and all civilians are to immediately seek their nearest head for transportation to a secure location.
-# alert-level-gamma-instructions = All civilians are to immediately seek their nearest head for transportation to a secure location.
-alert-level-gamma-announcement = Something has enacted DEFCON 2 in the sector. Crews are to avoid areas of conflict and/or potential danger where possible.
-alert-level-gamma-instructions = Crews are to avoid areas of conflict and/or danger where possible.
+alert-level-gamma = !! 2 !! - GAMMA
+alert-level-gamma-announcement = TSFMC High Command has determined that the Colossus Sector is now currently inhabitable, all plans to colonize the sector have been postponed and all active personnel are to be on maximum alert at all times. Civilians are required to by military law to report immediately to Flagship Halcyon and enlist as contractors.
+alert-level-gamma-instructions = The Federation is to eliminate all threats with immediate lethal force, all civilians report to Flagship Halcyon as soon as possible.
 
-# alert-level-delta = Delta
 alert-level-delta = !! 1 !! - DELTA
-# alert-level-delta-announcement = The station is currently under threat of imminent destruction. Crewmembers are advised to listen to heads of staff for more information.
-# alert-level-delta-instructions = Crewmembers are advised to listen to heads of staff for more information.
-alert-level-delta-announcement = WARNING. WARNING. Detected nuclear exchange in sector. Automatically raising alert level. Utmost caution and discretion advised. WARNING. WARNING.
-alert-level-delta-instructions = WARNING. Nuclear exchange confirmed in sector. Utmost caution and discretion advised. WARNING.
+alert-level-delta-announcement = The Trans-Solarian Federation has detected the presence of a nuclear weapon within the Colossus Sector. Utmost caution is advised
+alert-level-delta-instructions = !! WARNING: NUCLEAR WEAPON DETECTED !!
 
-# alert-level-epsilon = Epsilon
-alert-level-epsilon = !! 0 !! - EPSILON
-# alert-level-epsilon-announcement = Central Command has ordered the Epsilon security level on the station. Consider all contracts terminated.
-# alert-level-epsilon-instructions = Consider all contracts terminated.
-alert-level-epsilon-announcement = WARNING. WARNING. Central Command has raised security level in the sector. Utmost caution advised. WARNING. WARNING.
-alert-level-epsilon-instructions = WARNING. Extreme threat in sector. WARNING.
+alert-level-epsilon = !!! 0 !!! - EPSILON
+alert-level-epsilon-announcement = TSFMC High Command has determined the entire sector as hostile to the goals of the Trans-Solarian Federation. All civilian contracts are terminated and all non-personal are to report to Flagship Halcyon for execution.
+alert-level-epsilon-instructions = Eliminate all Non-TSFMC personnel. Consider everyone without a mindshield as Kill-On-Sight.
 
 # End Mono
