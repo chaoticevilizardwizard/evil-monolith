@@ -1,0 +1,19 @@
+- type: entity
+  id: ActionViperGroupTeleporter
+  name: VGX-831 teleport
+  description: Teleport to anywhere you can see.
+  components:
+  - type: WorldTargetAction
+    icon:
+      sprite: Objects/Magic/magicactions.rsi
+      state: blink
+    itemIconStyle: NoItem
+    useDelay: 15
+    sound:
+      path: /Audio/Magic/blink.ogg
+      params:
+        volume: 5
+    priority: -12
+    event: !type:ViperGroupTeleporterEvent
+    checkCanAccess: false
+    range: 0

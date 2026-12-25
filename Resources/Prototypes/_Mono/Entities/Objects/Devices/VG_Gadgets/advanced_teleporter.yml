@@ -1,0 +1,14 @@
+- type: entity
+  id: ExperimentalVGTeleporter
+  parent: [BaseItem, BaseFactionGearViper]
+  name: VGX-831 handheld teleporter
+  description: An advanced version of the now long out of production Syndicate Advanced Teleporter, developed and produced by the Viper Group this teleporter allows you to instantly warp to any location in your line of sight. Comes with a long cooldown.
+  components:
+  - type: Sprite
+    sprite: /Textures/_White/Objects/Devices/experimentalsyndicateteleporter.rsi
+    state: icon
+  - type: LimitedCharges
+    maxCharges: 1
+  - type: AutoRecharge
+    rechargeDuration: 15
+  - type: ViperGroupTeleporter
