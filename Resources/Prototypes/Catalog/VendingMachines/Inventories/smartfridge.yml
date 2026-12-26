@@ -1,2 +1,6 @@
 - type: vendingMachineInventory
   id: SmartFridgeInventory
+
+- type: vendingMachineInventory
+  id: SmartFridgeInventoryPOI
+

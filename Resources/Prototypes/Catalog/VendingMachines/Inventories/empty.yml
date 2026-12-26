@@ -1,2 +1,6 @@
 - type: vendingMachineInventory
   id: EmptyVendingMachineInventory
+
+- type: vendingMachineInventory
+  id: EmptyVendingMachineInventoryPOI
+

@@ -20,3 +20,26 @@
     LightImplanterLabeled: 4294967295 # Infinite
     MedTekCartridge: 4294967295 # Infinite
     BoxFolderMedicalDoctor: 4294967295 # Infinite
+
+- type: vendingMachineInventory
+  id: CiviMedVendInventoryPOI
+  startingInventory:
+    HandheldHealthAnalyzer: 4294967295
+    Brutepack: 4294967295
+    Ointment: 4294967295
+    Bloodpack: 4294967295
+    Gauze: 4294967295
+    EmergencyMedipen: 4294967295
+    PillCanisterTricordrazine: 4294967295
+    HypoMini: 4294967295
+    HypoMiniLimitedEdition: 4294967295
+    Hypospray: 4294967295
+    BodyBagFolded: 4294967295
+    ClothingEyesHudMedical: 4294967295
+    ClothingEyesEyepatchHudMedical: 4294967295
+    MedicalTrackingImplanterLabeled: 4294967295
+    SadTromboneImplanterLabeled: 4294967295
+    BikeHornImplanterLabeled: 4294967295
+    LightImplanterLabeled: 4294967295
+    MedTekCartridge: 4294967295
+    BoxFolderMedicalDoctor: 4294967295

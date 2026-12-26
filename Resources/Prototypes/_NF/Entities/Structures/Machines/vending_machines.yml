@@ -1,11 +1,11 @@
 - type: entity
-  parent: [BaseStructureDisableAnchoring, VendingMachineCredit]
+  parent: [BaseStructure, VendingMachineCredit]
   id: VendingMachineCuddlyCritterVend
   name: CuddlyCritterVend
   description: Step into the world of wonder and warmth with Cuddly Critters Vending Machine, a haven for plushie and toy enthusiasts alike.
   components:
   - type: VendingMachine
-    pack: CuddlyCritterVendInventory
+    pack: CuddlyCritterVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -31,13 +31,18 @@
   #   mod: 10
 
 - type: entity
-  parent: [BaseStructureDisableAnchoring, VendingMachineCredit]
+  parent: [VendingMachineCuddlyCritterVend, BaseStructureDisableAnchoring]
+  id: VendingMachineCuddlyCritterVendPOI
+  suffix: POI
+
+- type: entity
+  parent: [BaseStructure, VendingMachineCredit]
   id: VendingMachineAstroVend
   name: AstroVend
   description: Essential gear for the spaceman on the go.
   components:
   - type: VendingMachine
-    pack: AstroVendInventory
+    pack: AstroVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -61,21 +66,18 @@
     color: "#4b93ad"
 
 - type: entity
-  parent: VendingMachineAstroVend
+  parent: [VendingMachineAstroVend, BaseStructureDisableAnchoring]
   id: VendingMachineAstroVendPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: AstroVendPOIInventory
 
 - type: entity
-  parent: [BaseStructureDisableAnchoring, VendingMachineCredit]
+  parent: [BaseStructure, VendingMachineCredit]
   id: VendingMachineFlatpackVend
   name: FlatpackVend
   description: Essential tech for the spaceman on the go.
   components:
   - type: VendingMachine
-    pack: FlatpackVendInventory
+    pack: FlatpackVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -102,15 +104,25 @@
     mod: 25
 
 - type: entity
+  parent: [VendingMachineFlatpackVend, BaseStructureDisableAnchoring]
+  id: VendingMachineFlatpackVendPOI
+  suffix: POI
+
+- type: entity
   parent: [BaseStructureDisableAnchoring, VendingMachineFlatpackVend]
   id: VendingMachineExpeditionaryFlatpackVend
   name: Expeditionary FlatpackVend
   description: Essential tech for the spaceman on an expedition.
   components:
   - type: VendingMachine
-    pack: ExpeditionaryFlatpackVendInventory
+    pack: ExpeditionaryFlatpackVendInventoryPOI
   - type: Sprite
     sprite: _NF/Structures/Machines/VendingMachines/expeditionaryflatpackvend.rsi
+
+- type: entity
+  parent: [VendingMachineExpeditionaryFlatpackVend, BaseStructureDisableAnchoring]
+  id: VendingMachineExpeditionaryFlatpackVendPOI
+  suffix: POI
 
 - type: entity
   parent: [StorePresetUplink, VendingMachine] # Mono - Removed BaseStructureDisableAnchoring
@@ -163,7 +175,7 @@
   description: Essential gear for the bounty hunter on the go.
   components:
   - type: VendingMachine
-    pack: BountyVendInventory
+    pack: BountyVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -189,10 +201,6 @@
   parent: [ BaseStructureDisableAnchoring, VendingMachineBountyVend ]
   id: VendingMachineBountyVendPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: BountyVendPOIInventory
-    requiresCash: true
 
 - type: entity
   id: VendingMachineArcadia
@@ -201,7 +209,7 @@
   description: Selling clothes from another reality for cheap prices!
   components:
     - type: VendingMachine
-      pack: ArcadiaDrobeInventory
+      pack: ArcadiaDrobeInventoryPOI
       dispenseOnHitChance: 0.25
       dispenseOnHitThreshold: 2
       offState: off
@@ -229,13 +237,18 @@
       color: "#ff033e"
 
 - type: entity
+  id: VendingMachineArcadiaPOI
+  parent: [BaseStructureDisableAnchoring, VendingMachineArcadia]
+  suffix: POI
+
+- type: entity
   parent: VendingMachineCredit
   id: LessLethalVendingMachine
   name: LessLethalVend
   description: Making violence safe since '08.
   components:
     - type: VendingMachine
-      pack: LessLethalVendInventory
+      pack: LessLethalVendInventoryPOI
       dispenseOnHitChance: 0.25
       dispenseOnHitThreshold: 2
       offState: off
@@ -267,7 +280,7 @@
   suffix: POI
   components:
     - type: VendingMachine
-      pack: LessLethalVendPOIInventory
+      pack: LessLethalVendInventoryPOI
       requiresCash: true
 
 - type: entity
@@ -277,7 +290,7 @@
   description: Try not to aim for the eyes!
   components:
     - type: VendingMachine
-      pack: NonLethalVendInventory
+      pack: NonLethalVendInventoryPOI
       dispenseOnHitChance: 0.25
       dispenseOnHitThreshold: 2
       offState: off
@@ -305,13 +318,18 @@
       color: "#ff033e"
 
 - type: entity
-  parent: [BaseStructureDisableAnchoring, VendingMachineCredit]
+  parent: [BaseStructureDisableAnchoring, NonLethalVendingMachine]
+  id: NonLethalVendingMachinePOI
+  suffix: POI
+
+- type: entity
+  parent: [BaseStructure, VendingMachineCredit]
   id: VendingMachineAutoTuneVend
   name: AutoTune
   description: Feeling BASSed? Time to TUNE into AutoVend! Take NOTES and let your audience TREBLE.
   components:
   - type: VendingMachine
-    pack: AutoTuneVendInventory
+    pack: AutoTuneVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -355,13 +373,18 @@
   # - type: GhostTakeoverAvailable
 
 - type: entity
-  parent: [BaseStructureDisableAnchoring, VendingMachineCredit]
+  parent: [BaseStructureDisableAnchoring, VendingMachineAutoTuneVend]
+  id: VendingMachineAutoTuneVendPOI
+  suffix: POI
+
+- type: entity
+  parent: [BaseStructure, VendingMachineCredit]
   id: VendingMachinePottedPlantVend
   name: Plant-O-Matic
   description: Sometimes potted plants are the best crewmates money can get.
   components:
   - type: VendingMachine
-    pack: PottedPlantVendInventory
+    pack: PottedPlantVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -394,7 +417,7 @@
   description: A vending machine for TSFMC clothing!
   components:
   - type: VendingMachine
-    pack: NfsdDrobeInventory
+    pack: NfsdDrobeInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -415,13 +438,18 @@
     access: [["Tsfmc"]]
 
 - type: entity
-  parent: [BaseStructureDisableAnchoring, VendingMachineCredit]
+  parent: [BaseStructureDisableAnchoring, VendingMachineNfsdDrobe]
+  id: VendingMachineNfsdDrobePOI
+  suffix: POI
+
+- type: entity
+  parent: [BaseStructure, VendingMachineCredit]
   id: VendingMachineYarrrDrobe
   name: YarrrDrobe
   description: A vending machine for skallywags and booty lovers!
   components:
   - type: VendingMachine
-    pack: YarrrDrobeInventory
+    pack: YarrrDrobeInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -439,13 +467,18 @@
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
 
 - type: entity
+  parent: [BaseStructureDisableAnchoring, VendingMachineYarrrDrobe]
+  id: VendingMachineYarrrDrobePOI
+  suffix: POI
+
+- type: entity
   parent: VendingMachineCredit # Mono - removed BaseStructureDisableAnchoring
   id: VendingMachineNfsdTech
   name: TSFMCTech
   description: A vending machine for TSFMC tech!
   components:
   - type: VendingMachine
-    pack: NfsdTechInventory
+    pack: NfsdTechInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -466,12 +499,17 @@
     access: [["Tsfmc"]]
 
 - type: entity
+  parent: [BaseStructureDisableAnchoring, VendingMachineNfsdTech]
+  id: VendingMachineNfsdTechPOI
+  suffix: POI
+
+- type: entity
   parent: [BaseStructureDisableScrewing, BaseStructureIndestructible, BaseStructureAccessReaderImmuneToEmag, VendingMachineCart]
   id: NFVendingMachineCart
   suffix: SR
   components:
   - type: VendingMachine
-    pack: NFPTechInventory
+    pack: NFPTechInventoryPOI
     requiresCash: true
   - type: AccessReader
     access: [["CaelestinusCommand"]] #Monolith Change: Access change to allow DOC and Colonel to use it
@@ -479,14 +517,24 @@
     mod: 5
 
 - type: entity
+  parent: [BaseStructureDisableAnchoring, NFVendingMachineCart]
+  id: NFVendingMachineCartPOI
+  suffix: POI
+
+- type: entity
   parent: NFVendingMachineCart
   id: NFVendingMachineCartNfsd
   suffix: NFSD
   components:
   - type: VendingMachine
-    pack: NFPTechNfsdInventory
+    pack: NFPTechNfsdInventoryPOI
   - type: AccessReader
     access: [["TsfmcColonel"]]
+
+- type: entity
+  parent: [BaseStructureDisableAnchoring, NFVendingMachineCartNfsd]
+  id: NFVendingMachineCartNfsdPOI
+  suffix: POI
 
 # Mono
 - type: entity
@@ -495,9 +543,14 @@
   suffix: MMC
   components:
   - type: VendingMachine
-    pack: MonoPTechMieyoInventory
+    pack: MonoPTechMieyoInventoryPOI
   - type: AccessReader
     access: [["MieyoLiason"]]
+
+- type: entity
+  parent: [BaseStructureDisableAnchoring, MonoVendingMachineCartMieyo]
+  id: MonoVendingMachineCartMieyoPOI
+  suffix: POI
 
 # Punk stuff
 - type: entity
@@ -509,7 +562,7 @@
   description: A vandalized ClothesMate.
   components:
   - type: VendingMachine
-    pack: VendingMachineClothingPunkInventory
+    pack: VendingMachineClothingPunkInventoryPOI
     offState: broken
     brokenState: broken
     normalState: clothing-vandalized-unshaded
@@ -536,6 +589,11 @@
       scale: 0.7, 0.7
 
 - type: entity
+  parent: [BaseStructureDisableAnchoring, VendingMachineClothingPunk]
+  id: VendingMachineClothingPunkPOI
+  suffix: POI
+
+- type: entity
   parent:
   - VendingMachineCredit
   - PunkHoloGraffitiOverlay # Prototype can be located at \Resources\Prototypes\_NF\Entities\Structures\Holographic\graffiti.yml
@@ -544,7 +602,7 @@
   description: A vandalised BountyVend.
   components:
   - type: VendingMachine
-    pack: VendingMachineBountyVendPunkInventory
+    pack: VendingMachineBountyVendPunkInventoryPOI
     offState: broken
     brokenState: broken
     normalState: normal-unshaded
@@ -571,13 +629,18 @@
     color: "#4b93ad"
 
 - type: entity
+  parent: [BaseStructureDisableAnchoring, VendingMachineBountyVendPunk]
+  id: VendingMachineBountyVendPunkPOI
+  suffix: POI
+
+- type: entity
   parent: [BaseStructureDisableToolUse, BaseStructureIndestructible, VendingMachineCredit]
   id: VendingMachineFuelVend
   name: FuelVend
   description: A vendor selling fuel for ship engines. Smells like ozone.
   components:
   - type: VendingMachine
-    pack: VendingMachineFuelVendInventory
+    pack: VendingMachineFuelVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -601,11 +664,16 @@
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
 
 - type: entity
+  parent: [BaseStructureDisableAnchoring, VendingMachineFuelVend]
+  id: VendingMachineFuelVendPOI
+  suffix: POI
+
+- type: entity
   id: BaseCiviMedVend
   abstract: true
   components:
   - type: VendingMachine
-    pack: CiviMedVendInventory
+    pack: CiviMedVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -633,10 +701,15 @@
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
 
 - type: entity
-  parent: [BaseCiviMedVend, BaseStructureDisableAnchoring, BaseStructureIndestructible, VendingMachineCredit]
+  parent: [BaseCiviMedVend, BaseStructureIndestructible, VendingMachineCredit]
   id: VendingMachineCiviMedPlus
   name: CiviMed Plus
   description: CiviMed Plus, distributing lifesaving meds harder than the rocks you break! Miners, DON'T DIE!
+
+- type: entity
+  parent: [BaseStructureDisableAnchoring, VendingMachineCiviMedPlus]
+  id: VendingMachineCiviMedPlusPOI
+  suffix: POI
 
 - type: entity
   parent: [BaseCiviMedVend, BaseStructureDisableAnchoring, BaseStructureIndestructible, VendingMachineWallmount]
@@ -654,7 +727,7 @@
   description: Assist others in style! Dress in top-top shape for tip-top tips!
   components:
   - type: VendingMachine
-    pack: ValetDrobeInventory
+    pack: ValetDrobeInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -682,13 +755,18 @@
     access: [["Caelestinus"]] # Mail Carrier and Janitor teaming up to loot the machine dry.
 
 - type: entity
+  parent: [BaseStructureDisableAnchoring, VendingMachineValetDrobe]
+  id: VendingMachineValetDrobePOI
+  suffix: POI
+
+- type: entity
   parent: VendingMachineCredit
   id: VendingMachineMailVend
   name: MailVend
   description: Make your thoughts known, send a letter today!
   components:
   - type: VendingMachine
-    pack: MailVendInventory
+    pack: MailVendInventoryPOI
     offState: off
     brokenState: broken
     normalState: normal-unshaded
@@ -713,97 +791,61 @@
     energy: 1.6
     color: "#4b93ad"
 
+- type: entity
+  parent: [BaseStructureDisableAnchoring, VendingMachineMailVend]
+  id: VendingMachineMailVendPOI
+  suffix: POI
 # POI versions of upstream machines
 
 - type: entity
   parent: [VendingMachineAmmo, BaseStructureDisableAnchoring]
   id: VendingMachineAmmoPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: WeaponryWorksVendPOIInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachineEngivend, BaseStructureDisableAnchoring]
   id: VendingMachineEngivendPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: EngiVendPOIInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachineVendomat, BaseStructureDisableAnchoring]
   id: VendingMachineVendomatPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: VendomatPOIInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachineYouTool, BaseStructureDisableAnchoring]
   id: VendingMachineYouToolPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: YouToolPOIInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachineSalvage, BaseStructureDisableAnchoring]
   id: VendingMachineSalvagePOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: NFSalvageEquipmentPOIInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachineMediDrobe, BaseStructureDisableAnchoring]
   id: VendingMachineMediDrobePOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: MediDrobeInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachinePottedPlantVend, BaseStructureDisableAnchoring]
   id: VendingMachinePottedPlantVendPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: PottedPlantVendInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachineGames, BaseStructureDisableAnchoring]
   id: VendingMachineGamesPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: GoodCleanFunInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachineCigs, BaseStructureDisableAnchoring]
   id: VendingMachineCigsPOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: CigaretteMachineInventory
-    requiresCash: true
 
 - type: entity
   parent: [VendingMachineBooze, BaseStructureDisableAnchoring]
   id: VendingMachineBoozePOI
   suffix: POI
-  components:
-  - type: VendingMachine
-    pack: BoozeOMatInventory
-    requiresCash: true
 
 # Gas Tank Dispenser
 
@@ -811,7 +853,3 @@
   parent: [VendingMachineTankDispenserEVA, BaseStructureDisableAnchoring] #This one is flagged as POI
   id: VendingMachineTankDispenserEVAPOI
   suffix: POI, EVA [O2, N2]
-  components:
-  - type: VendingMachine
-    pack: TankDispenserEVAPOIInventory
-    requiresCash: true
