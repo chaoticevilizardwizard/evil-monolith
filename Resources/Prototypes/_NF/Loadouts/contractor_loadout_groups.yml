@@ -19,8 +19,8 @@
   - ContractorClothingUniformJumpskirtEngineering
   - ContractorClothingUniformJumpsuitHydroponics
   - ContractorClothingUniformJumpskirtHydroponics
-  - ContractorClothingUniformJumpsuitMedicalDoctor
-  - ContractorClothingUniformJumpskirtMedicalDoctor
+  #- ContractorClothingUniformJumpsuitMedicalDoctor #Mono - Remove md gear from contractors
+  #- ContractorClothingUniformJumpskirtMedicalDoctor #Mono - Remove md gear from contractors
   - ContractorClothingUniformJumpsuitScientist
   - ContractorClothingUniformJumpskirtScientist
   - ContractorClothingUniformJumpsuitColorWhite
@@ -73,19 +73,19 @@
   - ContractorClothingUniformJumpskirtBH
   - ContractorClothingUniformJumpsuitBHGrey
   - ContractorClothingUniformJumpskirtBHGrey
-  - ContractorUniformScrubsColorGreen
-  - ContractorUniformScrubsColorBlue
-  - ContractorUniformScrubsColorPurple
-  - ContractorClothingUniformJumpsuitParamedic
-  - ContractorClothingUniformJumpskirtParamedic
-  - ContractorClothingUniformJumpsuitVirology
-  - ContractorClothingUniformJumpskirtVirology
-  - ContractorClothingUniformJumpsuitChemistry
-  - ContractorClothingUniformJumpskirtChemistry
-  - ContractorClothingUniformJumpsuitGenetics
-  - ContractorClothingUniformJumpskirtGenetics
-  - ContractorClothingUniformJumpsuitPsychologist
-  - ContractorClothingUniformJumpskirtPsychologist
+  #- ContractorUniformScrubsColorGreen #Mono - Remove md gear from contractors start
+  #- ContractorUniformScrubsColorBlue
+  #- ContractorUniformScrubsColorPurple
+  #- ContractorClothingUniformJumpsuitParamedic
+  #- ContractorClothingUniformJumpskirtParamedic
+  #- ContractorClothingUniformJumpsuitVirology
+  #- ContractorClothingUniformJumpskirtVirology
+  #- ContractorClothingUniformJumpsuitChemistry
+  #- ContractorClothingUniformJumpskirtChemistry
+  #- ContractorClothingUniformJumpsuitGenetics
+  #- ContractorClothingUniformJumpskirtGenetics
+  #- ContractorClothingUniformJumpsuitPsychologist
+  #- ContractorClothingUniformJumpskirtPsychologist #Mono - Remove md gear from contractors end
   - ContractorClothingUniformJumpsuitScientistFormal
   - ContractorClothingUniformJumpsuitRoboticist
   - ContractorClothingUniformJumpskirtRoboticist
@@ -273,22 +273,22 @@
   - ContractorClothingBackpackDuffelScience
   - ContractorClothingBackpackSatchelScience
   - ContractorClothingBackpackMessengerScience
-  - ContractorClothingBackpackMedical
-  - ContractorClothingBackpackDuffelMedical
-  - ContractorClothingBackpackSatchelMedical
-  - ContractorClothingBackpackMessengerMedical
-  - ContractorClothingBackpackChemistry
-  - ContractorClothingBackpackDuffelChemistry
-  - ContractorClothingBackpackSatchelChemistry
-  - ContractorClothingBackpackMessengerChemistry
-  - ContractorClothingBackpackGenetics
-  - ContractorClothingBackpackDuffelGenetics
-  - ContractorClothingBackpackSatchelGenetics
-  - ContractorClothingBackpackMessengerGenetics
-  - ContractorClothingBackpackVirology
-  - ContractorClothingBackpackDuffelVirology
-  - ContractorClothingBackpackSatchelVirology
-  - ContractorClothingBackpackMessengerVirology
+  #- ContractorClothingBackpackMedical #Mono - Remove md gear from contractors start
+  #- ContractorClothingBackpackDuffelMedical
+  #- ContractorClothingBackpackSatchelMedical
+  #- ContractorClothingBackpackMessengerMedical
+  #- ContractorClothingBackpackChemistry
+  #- ContractorClothingBackpackDuffelChemistry
+  #- ContractorClothingBackpackSatchelChemistry
+  #- ContractorClothingBackpackMessengerChemistry
+  #- ContractorClothingBackpackGenetics
+  #- ContractorClothingBackpackDuffelGenetics
+  #- ContractorClothingBackpackSatchelGenetics
+  #- ContractorClothingBackpackMessengerGenetics
+  #- ContractorClothingBackpackVirology
+  #- ContractorClothingBackpackDuffelVirology
+  #- ContractorClothingBackpackSatchelVirology
+  #- ContractorClothingBackpackMessengerVirology #Mono - Remove md gear from contractors end
   - ContractorClothingBackpackEngineering
   - ContractorClothingBackpackDuffelEngineering
   - ContractorClothingBackpackSatchelEngineering
@@ -350,11 +350,11 @@
   - ContractorClothingOuterHoodieChaplain
   - ContractorClothingOuterNunRobe
   - ContractorClothingOuterCoatLab
-  - ContractorClothingOuterCoatLabGene
-  - ContractorClothingOuterCoatLabChem
+  # - ContractorClothingOuterCoatLabGene #Mono: Remove MD gear from contractor
+  # - ContractorClothingOuterCoatLabChem #Mono: Remove MD gear from contractor
   # - ContractorClothingOuterCoatLabRnd
   - ContractorClothingOuterCoatRobo
-  - ContractorClothingOuterCoatLabViro
+  # - ContractorClothingOuterCoatLabViro #Mono: Remove MD gear from contractor
   - ContractorClothingOuterBioScientist
   - ContractorClothingOuterWinterCoat
   - ContractorClothingOuterWinterCoatLong
@@ -367,14 +367,14 @@
   - ContractorClothingOuterWinterCargo
   - ContractorClothingOuterWinterMiner
   - ContractorClothingOuterWinterEngi
-  - ContractorClothingOuterWinterMed
-  - ContractorClothingOuterWinterChem
+  # - ContractorClothingOuterWinterMed #Mono: Remove MD gear from contractor
+  # - ContractorClothingOuterWinterChem #Mono: Remove MD gear from contractor
   - ContractorClothingOuterCoatParamedicWB
-  - ContractorClothingOuterWinterPara
+  # - ContractorClothingOuterWinterPara #Mono: Remove MD gear from contractor
   - ContractorClothingOuterWinterGen
   - ContractorClothingOuterWinterSci
   - ContractorClothingOuterWinterRobo
-  - ContractorClothingOuterWinterViro
+  # - ContractorClothingOuterWinterViro #Mono: Remove MD gear from contractor
   - ContractorClothingOuterWinterClown
   - ContractorClothingOuterWinterMime
   - ContractorClothingOuterWinterQM
@@ -382,7 +382,7 @@
 #  - ContractorClothingOuterWinterCMO # Temp removed for MOM. Will return if replaced.
   - ContractorClothingOuterWinterCE
 #  - ContractorClothingOuterCoatLabCmo # Temp removed for MOM. Will return if replaced.
-  - ContractorClothingOuterCoatLabSeniorPhysician
+  # - ContractorClothingOuterCoatLabSeniorPhysician #Mono: Remove MD gear from contractor
   - ContractorClothingOuterCoatRD
   - ContractorClothingOuterCoatLabSeniorResearcher
   - ContractorClothingOuterFlannelRed
@@ -732,7 +732,7 @@
   - ContractorSalvagePDA
   - ContractorResearchAssistantPDA
   - ContractorCargoPDA
-  - ContractorMedicalInternPDA
+  #- ContractorMedicalInternPDA #Mono: Remove MD gear from contractor
   - ContractorTechnicalAssistantPDA
   - ContractorServiceWorkerPDA
   - ContractorBartenderPDA
@@ -740,10 +740,10 @@
   - ContractorBotanistPDA
   - ContractorChaplainPDA
   - ContractorLibrarianPDA
-  - ContractorMedicalPDA
-  - ContractorParamedicPDA
-  - ContractorPsychologistPDA
-  - ContractorChemistryPDA
+  #- ContractorMedicalPDA #Mono: Remove MD gear from contractor start
+  #- ContractorParamedicPDA
+  #- ContractorPsychologistPDA
+  #- ContractorChemistryPDA  #Mono: Remove MD gear from contractor end
   - ContractorSciencePDA
   - ContractorReporterPDA
   - ContractorZookeeperPDA
@@ -753,7 +753,7 @@
   - ContractorQuartermasterPDA
   - ContractorSeniorResearcherPDA
   - ContractorRnDPDA
-  - ContractorSeniorPhysicianPDA
+  #- ContractorSeniorPhysicianPDA #Mono: Remove MD gear from contractor
   #- ContractorCMOPDA # Temp removed for MOM. Will return if replaced.
   - ContractorSeniorEngineerPDA
   - ContractorCEPDA

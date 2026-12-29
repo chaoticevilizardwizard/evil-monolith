@@ -123,8 +123,8 @@
   hideEffects:
   - !type:GroupLoadoutEffect
     proto: ShoesCapableNF
-  - !type:GroupLoadoutEffect
-    proto: NFNotDoc
+#  - !type:GroupLoadoutEffect #Mono
+#    proto: NFNotDoc
   price: 0 # Mono
   equipment:
     shoes: ClothingShoesColorWhite

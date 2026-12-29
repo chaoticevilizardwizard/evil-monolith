@@ -93,7 +93,7 @@
   parent: ClothingBeltMedical
   suffix: Filled
   components:
-  - type: StorageFill
+  - type: StorageFill #Mono: Changed so EMT, Medical, and M-Rig spawn with the same fill
     contents:
       - id: Brutepack
         amount: 2
@@ -103,17 +103,21 @@
         amount: 1
       - id: Gauze
       - id: EmergencyMedipen #You never know what people are going to latejoin into
+        amount: 3
 
 - type: entity
   id: ClothingBeltMedicalEMTFilled
   parent: ClothingBeltMedicalEMT
   suffix: Paramedic,Filled
   components:
-  - type: StorageFill
+  - type: StorageFill #Mono: Changed so EMT, Medical, and M-Rig spawn with the same fill
     contents:
       - id: Brutepack
+        amount: 2
       - id: Ointment
+        amount: 1
       - id: Bloodpack
+        amount: 1
       - id: Gauze
       - id: EmergencyMedipen #You never know what people are going to latejoin into
         amount: 3
@@ -168,14 +172,17 @@
   parent: ClothingBeltMilitaryWebbingMed
   suffix: Filled
   components:
-  - type: StorageFill
+  - type: StorageFill #Mono: Changed so EMT, Medical, and M-Rig spawn with the same fill
     contents:
-      - id: EpinephrineChemistryBottle
+      - id: Brutepack
         amount: 2
-      - id: EphedrineChemistryBottle
-        amount: 2
-      - id: OmnizineChemistryBottle
-      - id: MedkitCombatFilled
+      - id: Ointment
+        amount: 1
+      - id: Bloodpack
+        amount: 1
+      - id: Gauze
+      - id: EmergencyMedipen #You never know what people are going to latejoin into
+        amount: 3
 
 - type: entity
   parent: ClothingBeltWand

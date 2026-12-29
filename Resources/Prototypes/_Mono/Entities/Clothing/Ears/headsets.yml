@@ -235,3 +235,13 @@
     containers:
       key_slots:
       - EncryptionKeyStationFactionAllCivilian
+
+- type: entity
+  parent: ClothingHeadsetAltMedical
+  id: ClothingHeadsetAltMD
+  name: MD alt headset
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyStationFactionAllCivilian

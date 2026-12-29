@@ -2,3 +2,8 @@
   id: MdMedicClothingHeadsetMedical
   equipment:
     ears: ClothingHeadsetMD
+
+- type: loadout
+  id: MdMedicClothingHeadsetAltMedical
+  equipment:
+    ears: ClothingHeadsetAltMD

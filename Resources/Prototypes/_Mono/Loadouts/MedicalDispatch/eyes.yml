@@ -1,0 +1,4 @@
+- type: loadout
+  id: MdMedicClothingHudMedSec
+  equipment:
+    eyes: ClothingEyesHudMedSec

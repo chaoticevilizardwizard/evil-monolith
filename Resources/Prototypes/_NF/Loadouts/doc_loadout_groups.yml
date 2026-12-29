@@ -9,27 +9,29 @@
   fallbacks:
   - ChiefMedicalOfficerJumpsuit
   - ChiefMedicalOfficerJumpskirt
-
-- type: loadoutGroup
-  id: DocGloves
-  name: loadout-group-contractor-gloves
-  minLimit: 0
-  loadouts:
-  - NitrileGloves
-  - LatexGloves
-
-- type: loadoutGroup
-  id: DocBackpack
-  name: loadout-group-contractor-backpack
-  loadouts:
-  - DocClothingBackpackMedical
-  - DocClothingBackpackDuffelMedical
-  - DocClothingBackpackSatchelMedical
-  - DocClothingBackpackMessengerMedical
   subgroups:
-  - ContractorBackpack
-  fallbacks:
-  - DocClothingBackpackMedical
+  - MdMedicJumpsuit
+
+#- type: loadoutGroup #Mono
+#  id: DocGloves
+#  name: loadout-group-contractor-gloves
+#  minLimit: 0
+#  loadouts:
+#  - NitrileGloves
+#  - LatexGloves
+
+#- type: loadoutGroup #Mono
+#  id: DocBackpack
+#  name: loadout-group-contractor-backpack
+#  loadouts:
+#  - DocClothingBackpackMedical
+#  - DocClothingBackpackDuffelMedical
+#  - DocClothingBackpackSatchelMedical
+#  - DocClothingBackpackMessengerMedical
+#  subgroups:
+#  - ContractorBackpack
+#  fallbacks:
+#  - DocClothingBackpackMedical
 
 - type: loadoutGroup
   id: DocHead
@@ -40,15 +42,13 @@
   - ChiefMedicalOfficerBeret
   - CMOMedicalHeadMirror
   subgroups:
-  - ContractorHead
+  - MdMedicHead #Mono
 
 - type: loadoutGroup
   id: DocEars
   name: loadout-group-contractor-ears
   hidden: true # No point in showing this, it gets auto-selected.
   loadouts:
-  - MonoDocClothingCloak # Mono
-  - MonoDocClothingMantle # Mono
   - DocClothingHeadsetDoc
   fallbacks:
   - DocClothingHeadsetDoc
@@ -60,6 +60,8 @@
   loadouts:
   - DocClothingCloakCmo
   - DocClothingNeckMantleCMO
+  subgroups:
+  - MdMedicMisc #Mono
 
 - type: loadoutGroup
   id: DocNeck # Monolith: Misc slot
@@ -78,13 +80,13 @@
   fallbacks:
   - DocDocPDA
 
-- type: loadoutGroup
-  id: DocShoes
-  name: loadout-group-contractor-shoes
-  loadouts:
-  - DocClothingShoesColorWhite
-  - StcClothingShoesBootsLaceup # reused purposefully
-  subgroups:
-  - ContractorShoes
-  fallbacks:
-  - DocClothingShoesColorWhite
+#- type: loadoutGroup #Mono
+#  id: DocShoes
+#  name: loadout-group-contractor-shoes
+#  loadouts:
+#  - DocClothingShoesColorWhite
+#  - StcClothingShoesBootsLaceup # reused purposefully
+#  subgroups:
+#  - ContractorShoes
+#  fallbacks:
+#  - DocClothingShoesColorWhite

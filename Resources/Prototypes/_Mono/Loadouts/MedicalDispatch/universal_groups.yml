@@ -11,6 +11,7 @@
 - type: loadoutGroup
   id: MdMedicJumpsuit
   name: loadout-group-contractor-jumpsuit
+  minLimit: 1
   loadouts:
   - ATUJumpsuit
   - TAFJumpskirt
@@ -33,44 +34,59 @@
   - ContractorClothingUniformJumpskirtGenetics
   - ContractorClothingUniformJumpsuitPsychologist
   - ContractorClothingUniformJumpskirtPsychologist
-  fallbacks:
-  - MedicalDoctorJumpsuit
 
 - type: loadoutGroup
   id: MdMedicBackpack
   name: loadout-group-contractor-backpack
+  minLimit: 1
   loadouts:
   - MdMedicATUBackpack
   - MdMedicATUDuffel
   - MdMedicATUSatchel
+  - ContractorClothingBackpackMedical
+  - ContractorClothingBackpackDuffelMedical
+  - ContractorClothingBackpackSatchelMedical
+  - ContractorClothingBackpackMessengerMedical
+  - ContractorClothingBackpackChemistry
+  - ContractorClothingBackpackDuffelChemistry
+  - ContractorClothingBackpackSatchelChemistry
+  - ContractorClothingBackpackMessengerChemistry
+  - ContractorClothingBackpackGenetics
+  - ContractorClothingBackpackDuffelGenetics
+  - ContractorClothingBackpackSatchelGenetics
+  - ContractorClothingBackpackMessengerGenetics
+  - ContractorClothingBackpackVirology
+  - ContractorClothingBackpackDuffelVirology
+  - ContractorClothingBackpackSatchelVirology
+  - ContractorClothingBackpackMessengerVirology
   - MdMedicClothingModsuitParamedicPowerCell
-  subgroups:
-  - DocBackpack
-  fallbacks:
-  - DocClothingBackpackMedical
 
 - type: loadoutGroup
   id: MdMedicPDA
-  name: loadout-group-contractor-id
+  name: loadout-group-contractor-
+  minLimit: 1
   loadouts:
-  - MedicalDoctorPDA
-  - ContractorSeniorPhysicianPDA
-  fallbacks:
   - MdMedicMedicalPDA
+  - MedicalDoctorPDA
+  - ContractorMedicalInternPDA
+  - ContractorSeniorPhysicianPDA
+  - ContractorParamedicPDA
+  - ContractorPsychologistPDA
+  - ContractorChemistryPDA
+  - ContractorSeniorPhysicianPDA
 
 - type: loadoutGroup
   id: MdMedicEars
   name: loadout-group-contractor-ears
-  hidden: true # No point in showing this, it gets auto-selected.
+  minLimit: 1
   loadouts:
   - MdMedicClothingHeadsetMedical
-  fallbacks:
-  - MdMedicClothingHeadsetMedical
+  - MdMedicClothingHeadsetAltMedical
 
 - type: loadoutGroup
   id: MdMedicGloves
   name: loadout-group-contractor-gloves
-  minLimit: 0
+  minLimit: 1
   loadouts:
   - NitrileGloves
   - LatexGloves
@@ -100,40 +116,56 @@
 
 - type: loadoutGroup
   id: MdMedicShoes
-  name: loadout-group-contractor-gloves
-  minLimit: 0
+  name: loadout-group-contractor-shoes
+  minLimit: 1
   loadouts:
-  - NitrileGloves
-  - LatexGloves
+  - ContractorClothingShoesColorWhite
+  - ContractorClothingShoesColorBlue
+  - StcClothingShoesBootsLaceup
+  - MdMedicClothingShoesBootsWinterMed
+  - ContractorClothingShoesBootsWinterChem
+  - ContractorClothingShoesBootsWinterGenetics
+  - ContractorClothingShoesBootsWinterParamedic
+  - ContractorClothingShoesBootsWinterViro
 
 - type: loadoutGroup
   id: MdMedicFace
-  name: loadout-group-contractor-gloves
-  minLimit: 0
+  name: loadout-group-contractor-face
+  minLimit: 1
   loadouts:
-  - NitrileGloves
-  - LatexGloves
+  - ContractorClothingMaskBreathMedical
+  - ContractorClothingMaskSterile
 
 - type: loadoutGroup
   id: MdMedicGlasses
-  name: loadout-group-contractor-gloves
-  minLimit: 0
+  name: loadout-group-contractor-glasses
+  minLimit: 1
   loadouts:
-  - NitrileGloves
-  - LatexGloves
+  - ContractorClothingEyesHudMedical
+  - ContractorClothingEyesPGlassesMedical
+  - ContractorClothingEyesEyepatchHudMedical
+  - MdMedicClothingHudMedSec
 
 - type: loadoutGroup
   id: MdMedicBelt
-  name: loadout-group-contractor-gloves
-  minLimit: 0
+  name: loadout-group-contractor-belt
+  minLimit: 1
   loadouts:
-  - NitrileGloves
-  - LatexGloves
+  - ContractorClothingBeltMedicalFilled
+  - ContractorClothingBeltMedicalEMTFilled
+  - MdMedicClothingWebbingMedicalFilled
 
 - type: loadoutGroup
   id: MdMedicOuterClothing
-  name: loadout-group-contractor-gloves
+  name: loadout-group-contractor-outerclothing
   minLimit: 0
   loadouts:
-  - NitrileGloves
-  - LatexGloves
+  - ContractorClothingOuterCoatLab
+  - ContractorClothingOuterCoatLabGene
+  - ContractorClothingOuterCoatLabChem
+  - ContractorClothingOuterCoatLabViro
+  - ContractorClothingOuterCoatLabSeniorPhysician
+  - ContractorClothingOuterWinterMed
+  - ContractorClothingOuterWinterChem
+  - ContractorClothingOuterWinterPara
+  - ContractorClothingOuterWinterViro

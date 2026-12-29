@@ -214,8 +214,8 @@
   effects:
   - !type:GroupLoadoutEffect
     proto: ContractorT1
-  - !type:GroupLoadoutEffect
-    proto: NFNotDoc
+#  - !type:GroupLoadoutEffect #Mono
+#    proto: NFNotDoc
   price: 0 # Mono
   equipment:
     back: ClothingBackpackMedical
@@ -225,9 +225,9 @@
   effects:
   - !type:GroupLoadoutEffect
     proto: ContractorT1
-  hideEffects:
-  - !type:GroupLoadoutEffect
-    proto: NFNotDoc
+#  hideEffects:
+#  - !type:GroupLoadoutEffect #Mono
+#    proto: NFNotDoc
   price: 0 # Mono
   equipment:
     back: ClothingBackpackDuffelMedical
@@ -237,9 +237,9 @@
   effects:
   - !type:GroupLoadoutEffect
     proto: ContractorT1
-  hideEffects:
-  - !type:GroupLoadoutEffect
-    proto: NFNotDoc
+#  hideEffects:
+#  - !type:GroupLoadoutEffect #Mono
+#    proto: NFNotDoc
   price: 0 # Mono
   equipment:
     back: ClothingBackpackSatchelMedical
@@ -249,9 +249,9 @@
   effects:
   - !type:GroupLoadoutEffect
     proto: ContractorT1
-  hideEffects:
-  - !type:GroupLoadoutEffect
-    proto: NFNotDoc
+#  hideEffects:
+#  - !type:GroupLoadoutEffect #Mono
+#    proto: NFNotDoc
   price: 0 # Mono
   equipment:
     back: ClothingBackpackMessengerMedical

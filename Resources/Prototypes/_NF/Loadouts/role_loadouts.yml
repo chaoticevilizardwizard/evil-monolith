@@ -287,18 +287,18 @@
 - type: roleLoadout
   id: JobDirectorOfCare
   groups:
-  - DocHead
+  - DocHeadMdMedicHead
   - DocNeck # Monolith: Misc slot
   - DocMisc # Monolith: Misc slot
   - CaelestinusBodyCam
   - DocJumpsuit
-  - DocGloves
-  - MdMedicBackpack
-  - ContractorOuterClothing
-  - DocShoes
-  - ContractorFace
-  - ContractorGlasses
-  - MercenaryBelt # Mono
+  - MdMedicGloves # Mono
+  - MdMedicBackpack # Mono
+  - MdMedicOuterClothing # Mono
+  - MdMedicShoes # Mono
+  - MdMedicFace # Mono
+  - MdMedicGlasses # Mono
+  - MdMedicBelt # Mono
   - DocEars
   - ContractorBoxSurvival
   - DocPDA

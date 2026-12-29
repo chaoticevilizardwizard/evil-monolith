@@ -1,0 +1,5 @@
+- type: loadout
+  id: MdMedicClothingWebbingMedicalFilled
+  name: medical chest rig
+  equipment:
+    belt: ClothingBeltMilitaryWebbingMedFilled

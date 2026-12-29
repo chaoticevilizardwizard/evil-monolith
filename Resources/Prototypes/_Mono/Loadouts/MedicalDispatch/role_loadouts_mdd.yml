@@ -5,13 +5,14 @@
   - ContractorNeck
   - MdMedicMisc
   - MdMedicJumpsuit
+  - CaelestinusBodyCam
   - MdMedicGloves
   - MdMedicBackpack
-  - ContractorOuterClothing
+  - MdMedicOuterClothing
   - MdMedicShoes
   - MdMedicFace
   - MdMedicGlasses
-  - MercenaryBelt
+  - MdMedicBelt
   - MdMedicEars
   - ContractorBoxSurvival
   - MdMedicPDA
