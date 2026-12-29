@@ -7,3 +7,13 @@
   id: TAFJumpskirt
   equipment:
     jumpsuit: ClothingUniformJumpskirtTAF
+
+- type: loadout
+  id: MDBrigmedJumpsuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBrigmedic
+
+- type: loadout
+  id: MDBrigmedJumpskirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBrigmedic

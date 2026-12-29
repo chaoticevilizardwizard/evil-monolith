@@ -8,9 +8,9 @@
   - MdMedicGloves
   - MdMedicBackpack
   - ContractorOuterClothing
-  - ContractorShoes
-  - ContractorFace
-  - ContractorGlasses
+  - MdMedicShoes
+  - MdMedicFace
+  - MdMedicGlasses
   - MercenaryBelt
   - MdMedicEars
   - ContractorBoxSurvival

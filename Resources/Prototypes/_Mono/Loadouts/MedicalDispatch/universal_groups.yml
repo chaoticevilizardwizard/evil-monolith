@@ -16,6 +16,8 @@
   - TAFJumpskirt
   - MedicalDoctorJumpsuit
   - MedicalDoctorJumpskirt
+  - MDBrigmedJumpsuit
+  - MDBrigmedJumpskirt
   - MedicalBlueScrubs
   - MedicalGreenScrubs
   - MedicalPurpleScrubs
@@ -44,7 +46,6 @@
   - MdMedicClothingModsuitParamedicPowerCell
   subgroups:
   - DocBackpack
-  - ContractorBackpack
   fallbacks:
   - DocClothingBackpackMedical
 
@@ -90,6 +91,49 @@
   minLimit: 0
   loadouts:
   - MdMedicATUSeniorCap
-  subgroups:
-  - ContractorHead
+  - ContractorClothingHeadHatSurgcapGreen
+  - ContractorClothingHeadHatSurgcapBlue
+  - ContractorClothingHeadHatSurgcapPurple
+  - ContractorClothingHeadHatBeretMedic
+  - ContractorClothingHeadNurseHat
+  - ContractorClothingHeadHatParamedicsoft
 
+- type: loadoutGroup
+  id: MdMedicShoes
+  name: loadout-group-contractor-gloves
+  minLimit: 0
+  loadouts:
+  - NitrileGloves
+  - LatexGloves
+
+- type: loadoutGroup
+  id: MdMedicFace
+  name: loadout-group-contractor-gloves
+  minLimit: 0
+  loadouts:
+  - NitrileGloves
+  - LatexGloves
+
+- type: loadoutGroup
+  id: MdMedicGlasses
+  name: loadout-group-contractor-gloves
+  minLimit: 0
+  loadouts:
+  - NitrileGloves
+  - LatexGloves
+
+- type: loadoutGroup
+  id: MdMedicBelt
+  name: loadout-group-contractor-gloves
+  minLimit: 0
+  loadouts:
+  - NitrileGloves
+  - LatexGloves
+
+- type: loadoutGroup
+  id: MdMedicOuterClothing
+  name: loadout-group-contractor-gloves
+  minLimit: 0
+  loadouts:
+  - NitrileGloves
+  - LatexGloves

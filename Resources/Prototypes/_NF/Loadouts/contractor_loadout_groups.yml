@@ -485,14 +485,14 @@
   - ContractorClothingShoesBootsWinterCap
   - ContractorClothingShoesBootsWinterCargo
   - ContractorClothingShoesBootsWinterChef
-  - ContractorClothingShoesBootsWinterChem
+#  - ContractorClothingShoesBootsWinterChem #Mono: Remove MD gear from contractor
   - ContractorClothingShoesBootsWinterEngi
-  - ContractorClothingShoesBootsWinterGenetics
+#  - ContractorClothingShoesBootsWinterGenetics #Mono: Remove MD gear from contractor
   - ContractorClothingShoesBootsWinterMiner
-  - ContractorClothingShoesBootsWinterParamedic
+#  - ContractorClothingShoesBootsWinterParamedic #Mono: Remove MD gear from contractor
   - ContractorClothingShoesBootsWinterRobo
   - ContractorClothingShoesBootsWinterSci
-  - ContractorClothingShoesBootsWinterViro
+#  - ContractorClothingShoesBootsWinterViro #Mono: Remove MD gear from contractor
   - ContractorClothingShoesBootsJack
   - ContractorClothingShoesLeather
   - ContractorClothingShoesBootsLaceup
@@ -559,12 +559,12 @@
   - ContractorClothingHeadHatBowlerHat
   - ContractorClothingHeadHatGreyFlatcap
   - ContractorClothingHeadHatBrownFlatcap
-  - ContractorClothingHeadHatParamedicsoft
-  - ContractorClothingHeadNurseHat
-  - ContractorClothingHeadHatBeretMedic
-  - ContractorClothingHeadHatSurgcapGreen
-  - ContractorClothingHeadHatSurgcapBlue
-  - ContractorClothingHeadHatSurgcapPurple
+#  - ContractorClothingHeadHatParamedicsoft #Mono: Remove MD gear from contractor
+#  - ContractorClothingHeadNurseHat
+#  - ContractorClothingHeadHatBeretMedic
+#  - ContractorClothingHeadHatSurgcapGreen
+#  - ContractorClothingHeadHatSurgcapBlue
+#  - ContractorClothingHeadHatSurgcapPurple
   - ContractorClothingHeadHatFedoraGrey
   - ContractorClothingHeadHatFedoraBrown
 # - ContractorClothingHeadHatCapcap # Mono: remove captain gear from contractor
