@@ -339,8 +339,8 @@
   - !type:GroupLoadoutEffect
     proto: ContractorT1
   hideEffects:
-  - !type:GroupLoadoutEffect
-    proto: NFNotDocOrStc
+#  - !type:GroupLoadoutEffect #Mono
+#    proto: NFNotDocOrStc
   - !type:GroupLoadoutEffect
     proto: ShoesCapableNF
   price: 0 # Mono
